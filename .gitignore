@@ -1,0 +1,10 @@
+01_af3/json_inputs/
+01_af3/logs/
+02_foldseek/demo_output/
+02_foldseek/target_cifs/
+02_foldseek/target_db/
+02_foldseek/tmp/
+__pycache__/
+*.pyc
+
+AUDIT_REVIEW.md
