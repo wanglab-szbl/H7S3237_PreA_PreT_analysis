@@ -1,5 +1,12 @@
 # H7S3237 PreA/PreT Structural Search
 
+## Associated publication
+Ye, J., Chen, B., Xu, Y. et al. Systemic 5-fluorouracil drives competitive release of multidrug-resistant virulent Enterococcus faecalis lineages in the gut. Nature Communications (2026).
+
+https://doi.org/10.1038/s41467-026-80349-3
+
+## Overview
+
 This package contains source code and a compact real demo dataset for the
 H7S3237 PreA/PreT structural-search workflow. It has two parts:
 
